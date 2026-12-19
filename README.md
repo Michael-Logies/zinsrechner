@@ -33,6 +33,15 @@ Michael Logies. Prüfreferenzen: tests/ (Goldmaster-Datenpunkte).
     node webapp/build.js      # erzeugt dist/zinsrechner.html (Einzeldatei)
     node tests/test-core.js   # Goldmaster-Gegenproben + Identitätstests
 
+## Rückmeldung und Fragen
+
+Fragen zur Bedienung oder zu Berechnungen gehören in
+[Discussions](https://github.com/Michael-Logies/zinsrechner/discussions),
+Fehlerberichte als
+[Issue](https://github.com/Michael-Logies/zinsrechner/issues) — kurz
+beschreiben: was getan wurde, was erwartet wurde, was stattdessen
+passierte. Beides wird best-effort betreut.
+
 ## Lizenz
 
 Copyright (C) 2026 Michael Logies
